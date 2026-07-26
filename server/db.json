@@ -11,15 +11,6 @@
     },
     {
       "id": 2,
-      "title": "El amor en los tiempos del cólera",
-      "authorId": 1,
-      "genre": "Novela",
-      "year": 1985,
-      "stock": 3,
-      "isbn": "978-0-14-028327-4"
-    },
-    {
-      "id": 3,
       "title": "1984",
       "authorId": 2,
       "genre": "Distopía",
@@ -28,31 +19,13 @@
       "isbn": "978-0-452-28423-4"
     },
     {
-      "id": 4,
+      "id": 3,
       "title": "Don Quijote de la Mancha",
       "authorId": 3,
       "genre": "Clásico",
       "year": 1605,
       "stock": 2,
       "isbn": "978-84-376-0494-7"
-    },
-    {
-      "id": 5,
-      "title": "La Odisea",
-      "authorId": 4,
-      "genre": "Épica",
-      "year": -800,
-      "stock": 4,
-      "isbn": "978-84-206-8127-2"
-    },
-    {
-      "title": "El capitán Alatriste",
-      "authorId": 5,
-      "genre": "Novela histórica y de aventuras",
-      "year": 1996,
-      "stock": 5,
-      "isbn": "",
-      "id": 6
     }
   ],
   "authors": [
@@ -61,7 +34,7 @@
       "name": "Gabriel García Márquez",
       "nationality": "Colombiana",
       "birthYear": 1927,
-      "active": false
+      "active": true
     },
     {
       "id": 2,
@@ -76,49 +49,76 @@
       "nationality": "Española",
       "birthYear": 1547,
       "active": false
-    },
-    {
-      "id": 4,
-      "name": "Homero",
-      "nationality": "Griega",
-      "birthYear": -850,
-      "active": false
-    },
-    {
-      "name": "Arturo Pérez-Reverte",
-      "nationality": "Española",
-      "birthYear": 1951,
-      "active": true,
-      "id": 5
     }
   ],
   "members": [
     {
-      "id": 1,
+      "id": 2,
       "name": "Carlos Rodríguez",
       "email": "carlos@gmail.com",
-      "phone": "0414-9874612",
-      "joinDate": "2026-06-29",
+      "phone": "04121234567",
+      "joinDate": "2026-07-25",
       "active": true,
-      "loans": 2
+      "loans": 0
+    }
+  ],
+  "loans": [],
+  "users": [
+    {
+      "id": 1,
+      "name": "Administrador",
+      "email": "admin@booklib.com",
+      "password": "admin123",
+      "role": "admin",
+      "active": true
     },
     {
       "id": 2,
-      "name": "Anggelo Huz",
-      "email": "anggelo@gmail.com",
-      "phone": "0424-7654321",
-      "joinDate": "2025-05-20",
-      "active": true,
-      "loans": 1
+      "name": "Usuario Demo",
+      "email": "user@booklib.com",
+      "password": "user123",
+      "role": "user",
+      "active": true
     },
     {
-      "id": 3,
-      "name": "Cristiano Ronaldo",
-      "email": "siuu@gmail.com",
-      "phone": "0412-9876543",
-      "joinDate": "2025-11-08",
-      "active": false,
-      "loans": 0
+      "name": "Carlos",
+      "email": "carlosrodriguez3152@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "active": true,
+      "id": 3
+    },
+    {
+      "name": "Carlos",
+      "email": "ADADAD@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "active": true,
+      "id": 4
+    },
+    {
+      "name": "Carlos R",
+      "email": "carlos1@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "active": true,
+      "id": 5
+    },
+    {
+      "name": "Carlos rrr",
+      "email": "car@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "active": true,
+      "id": 6
+    },
+    {
+      "name": "Cristiano",
+      "email": "cristiano@gmail.com",
+      "password": "123456",
+      "role": "user",
+      "active": true,
+      "id": 7
     }
   ]
 }
